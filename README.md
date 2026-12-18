@@ -16,8 +16,8 @@
 
 | <img width="1000"><br><p align="center">Language | <img width="1000" height="1"><br><p align="center">Bytes | <img width="1000" height="1"><br><p align="center">Percentage |
 |:----------|:----------:|----------:|
-| [Python](https://github.com/search?q=user:daor95+language:Python) | 934.2 kB | 61.60% |
-| [Java](https://github.com/search?q=user:daor95+language:Java) | 304.8 kB | 20.10% |
+| [Python](https://github.com/search?q=user:daor95+language:Python) | 934.4 kB | 61.61% |
+| [Java](https://github.com/search?q=user:daor95+language:Java) | 304.8 kB | 20.09% |
 | [ASL](https://github.com/search?q=user:daor95+language:ASL) | 119.8 kB | 7.90% |
 | [TeX](https://github.com/search?q=user:daor95+language:TeX) | 64.7 kB | 4.26% |
 | [JavaScript](https://github.com/search?q=user:daor95+language:JavaScript) | 47.8 kB | 3.15% |
@@ -33,7 +33,7 @@
 
 | <img width="1000"><br><p align="center">Repository | <img width="1000" height="1"><br><p align="center">Commits  |
 |:----------|----------:|
-| [daor95](https://github.com/daor95/daor95) | 305 |
+| [daor95](https://github.com/daor95/daor95) | 306 |
 | [book-exercise-docs](https://github.com/daor95/book-exercise-docs) | 136 |
 | [usbt0p/enxsof_proyect](https://github.com/usbt0p/enxsof_proyect) | 122 |
 | [python-components](https://github.com/daor95/python-components) | 60 |
@@ -50,7 +50,7 @@
 | [SantiagoRR2004/SantiagoRR2004](https://github.com/SantiagoRR2004/SantiagoRR2004) | 1 |
 | [curso-git-github-uvm-22-23](https://github.com/daor95/curso-git-github-uvm-22-23) | 0 |
 | [daor95.github.io](https://github.com/daor95/daor95.github.io) | 0 |
-| Total | 716 |
+| Total | 717 |
 
 ## Collaborators
 
